@@ -1,0 +1,22 @@
+# Sakura Android — primera versión PWA
+
+Esta carpeta contiene la primera base instalable de Sakura:
+- Interfaz adaptable a Android.
+- Icono de libro y flor sakura.
+- Animación de pétalos.
+- Selector de imagen, audio, vídeo y enlace.
+- Vista previa local de imágenes.
+- Preferencias de narración: Rol descriptivo y detalle extremo.
+- Borrador local y botón para copiar.
+
+## Importante
+Esta versión todavía NO analiza contenido con inteligencia artificial ni genera narraciones automáticamente. Para eso hace falta conectar un backend seguro con un proveedor de IA. No coloques claves API dentro de `index.html`.
+
+## Cómo ponerla en tu Android usando solo el celular
+1. Sube el contenido de esta carpeta a un repositorio GitHub (puedes crear el repositorio desde github.com en el navegador).
+2. En el repositorio, abre Settings → Pages.
+3. En Build and deployment, elige Deploy from a branch, selecciona `main` y `/ (root)`, y guarda.
+4. Abre la dirección HTTPS que GitHub Pages te proporcione en Chrome en tu Android.
+5. En Chrome, abre el menú ⋮ y elige “Instalar aplicación” o “Añadir a pantalla de inicio”.
+
+La instalación como PWA requiere publicarla en un sitio HTTPS. Esta primera entrega no es todavía un APK nativo.
